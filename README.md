@@ -18,7 +18,7 @@ This project is a submission for the Caprae Capital Developer Intern pre-work as
 [ai_analysis_results.pdf](https://github.com/user-attachments/files/22681173/ai_analysis_results.pdf)
 
 
-Uploading Screen Recording 2025-10-03 at 6.31.35 PM.mov…
+
 
 
 
